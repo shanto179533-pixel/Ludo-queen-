@@ -1,0 +1,1 @@
+Flutter create-generated Android platform folder placeholder. Run `flutter create .` from project root to generate the native Android Gradle wrapper and platform files if absent.
